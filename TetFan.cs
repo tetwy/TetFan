@@ -1274,15 +1274,15 @@ namespace TetFan
                 f.StartPosition = FormStartPosition.CenterScreen;
                 f.FormBorderStyle = FormBorderStyle.FixedDialog;
                 f.MaximizeBox = false; f.MinimizeBox = false;
-                f.ClientSize = new Size(420, 190);
+                f.ClientSize = new Size(420, 260);
                 var l = new Label
                 {
-                    Left = 20, Top = 16, Width = 380, Height = 120,
+                    Left = 20, Top = 16, Width = 380, Height = 180,
                     Font = new Font("Segoe UI", 10f),
                     Text = "Bu cihaz desteklenmiyor.\r\n\r\nAlgılanan cihaz: " + maker + " " + model +
                            "\r\n\r\nTet Fan yalnız Dell G16 7630 için yapıldı ve test edildi. Fanlara hiçbir ayar yazılmadı."
                 };
-                var b = new Button { Text = "Kapat", Width = 90, Height = 30, Left = 310, Top = 146, DialogResult = DialogResult.OK };
+                var b = new Button { Text = "Kapat", Width = 90, Height = 30, Left = 310, Top = 216, DialogResult = DialogResult.OK };
                 f.Controls.Add(l); f.Controls.Add(b);
                 f.AcceptButton = b;
                 f.ShowDialog();
